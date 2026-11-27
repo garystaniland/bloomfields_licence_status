@@ -1,0 +1,11 @@
+Bloomfields ERP licence status (kill switch)
+Signed:       27 Nov 2026 23:11 UTC
+Switched off: none
+Made by blf-licence. Editing this file makes it invalid.
+
+-----BEGIN BLOOMFIELDS ERP STATUS-----
+eyJmb3JtYXQiOjEsImlzc3VlZFV0YyI6IjIwMjYtMTEtMjdUMjM6MTE6NDkuODc0
+MDU0MVoiLCJrZXlJZCI6ImJsZi0yMDI2LTExIiwic3dpdGNoZWRPZmYiOltdLCJu
+b3RlcyI6bnVsbH0=.Mi38V2Tn/4AkbE+TwUEh187CNBRexi4fAZ/aRHT7FLY44Jh
+cZQVA7xvIG0mTqybRuuPdsWGgUaeFgqC17Ik+YA==
+-----END BLOOMFIELDS ERP STATUS-----
